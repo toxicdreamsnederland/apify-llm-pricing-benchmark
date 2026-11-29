@@ -1,2 +1,6 @@
-# apify-llm-pricing-benchmark
-Apify Actor &amp; FinOps Calculator: Compares live frontier LLM API token costs, caching discounts, and monthly agent workload expenses via TokenLedger.
+# LLM API Token Pricing & FinOps Benchmark Calculator (Apify Actor)
+
+Rank exact monthly LLM API token costs across frontier providers for your agent or SaaS workload.
+
+## Need Daily Automated JSON Feeds & Context-Cliff Alerts?
+👉 **TokenLedger FinOps Pro (€29/mo JSON API Feed):** [https://tokenledger.dynonode.com](https://tokenledger.dynonode.com)
