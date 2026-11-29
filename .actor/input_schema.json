@@ -1,0 +1,29 @@
+{
+  "title": "LLM FinOps Cost Calculator Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "requestsPerDay": {
+      "title": "Requests Per Day",
+      "type": "integer",
+      "default": 1000,
+      "minimum": 1,
+      "maximum": 10000000
+    },
+    "avgInputTokens": {
+      "title": "Average Input Tokens Per Request",
+      "type": "integer",
+      "default": 2500,
+      "minimum": 10
+    },
+    "avgOutputTokens": {
+      "title": "Average Output Tokens Per Request",
+      "type": "integer",
+      "default": 600,
+      "minimum": 10
+    }
+  },
+  "required": [
+    "requestsPerDay"
+  ]
+}
