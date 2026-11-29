@@ -1,0 +1,12 @@
+{
+  "actorSpecification": 1,
+  "name": "llm-token-pricing-finops-calculator",
+  "title": "LLM API Token Pricing & Monthly Agent FinOps Calculator",
+  "description": "Calculates and ranks exact monthly LLM API token costs across frontier models for your daily request volume and input/output token profile.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-start"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile"
+}
