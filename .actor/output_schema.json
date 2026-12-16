@@ -1,0 +1,14 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "LLM API Pricing & FinOps Benchmark Results",
+  "description": "Ranked monthly LLM API token cost estimates across frontier models.",
+  "type": "object",
+  "properties": {
+    "overview": {
+      "type": "string",
+      "title": "Audit Results Dataset",
+      "description": "Ranked monthly LLM API token cost estimates across frontier models.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
